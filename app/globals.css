@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --bg-soft: #0d0d0f;
+  --panel: rgba(18, 18, 22, 0.74);
+  --panel-strong: rgba(24, 24, 29, 0.92);
+  --stroke: rgba(255, 255, 255, 0.08);
+  --text: #f5f7f0;
+  --muted: #91939f;
+  --lime: #c8ff3d;
+  --magenta: #ff2faf;
+}
+
+html[data-theme="graphite"] {
+  color-scheme: dark;
+  --bg: #0a0c10;
+  --bg-soft: #12161d;
+  --panel: rgba(20, 22, 28, 0.8);
+  --panel-strong: rgba(28, 31, 39, 0.94);
+  --stroke: rgba(255, 255, 255, 0.08);
+  --text: #eef2f7;
+  --muted: #99a4b5;
+  --lime: #baf841;
+  --magenta: #ff4cb4;
+}
+
+html[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #07111f;
+  --bg-soft: #0b1729;
+  --panel: rgba(14, 23, 39, 0.82);
+  --panel-strong: rgba(20, 31, 52, 0.96);
+  --stroke: rgba(255, 255, 255, 0.08);
+  --text: #eef5ff;
+  --muted: #92a3ba;
+  --lime: #b0f032;
+  --magenta: #ff54bd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, color-mix(in srgb, var(--magenta) 18%, transparent), transparent 24%),
+    radial-gradient(circle at top right, color-mix(in srgb, var(--lime) 14%, transparent), transparent 28%),
+    linear-gradient(180deg, color-mix(in srgb, var(--bg) 88%, black) 0%, var(--bg) 100%);
+  color: var(--text);
+  font-family: "SF Pro Display", "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(200, 255, 61, 0.35);
+  color: #050505;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--panel-strong) 92%, white 8%),
+    color-mix(in srgb, var(--panel) 88%, transparent)
+  );
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--stroke);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 14%, transparent);
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}

@@ -1,0 +1,9 @@
+export { platformRuntime } from "@/services/platform/runtime";
+export { createProviderPlugin } from "@/services/platform/provider-sdk";
+export { createStudioPlugin } from "@/services/platform/plugin-sdk";
+export { EventBus } from "@/services/platform/event-bus";
+export { StateManager } from "@/services/platform/state-manager";
+export { TaskQueue } from "@/services/platform/task-queue";
+export { ExecutionEngine } from "@/services/platform/execution-engine";
+export { BackgroundJobManager } from "@/services/platform/background-jobs";
+export { PluginRegistry } from "@/services/platform/plugin-registry";
